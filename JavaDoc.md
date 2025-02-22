@@ -8,4 +8,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 `javadoc MojaKlasa.java`<br><br>
 `javadoc *.java`<br>
 ### Wynik
-![Wynik JavaDoc](https://cdn.discordapp.com/attachments/1034029157065171026/1340967128307732512/image.png?ex=67badff5&is=67b98e75&hm=5aab97a38bcfe6cd0a748cba2830ac99b18800585c9f1565380f5a9352b76801&)
+![Wynik JavaDoc](https://cdn.discordapp.com/attachments/1034029157065171026/1342935017084424374/image.png?ex=67bb7132&is=67ba1fb2&hm=3c5037d956fed783cfbc06e18c7a7c07819d318f92331bc253e20b4a9b895769&)
