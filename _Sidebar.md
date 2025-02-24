@@ -1,4 +1,4 @@
-### [Spis Treści](https://github.com/Materdelo/zse-docs-gh/wiki/Spis-tre%C5%9Bci)
+# [Spis Treści](https://github.com/Materdelo/zse-docs-gh/wiki/Spis-tre%C5%9Bci)
   - [JavaDoc](https://github.com/Materdelo/zse-docs-gh/wiki/JavaDoc)
   - [PyDoc](https://github.com/Materdelo/zse-docs-gh/wiki/PyDoc)
   - [Sphinx](https://github.com/Materdelo/zse-docs-gh/wiki/Sphinx)
