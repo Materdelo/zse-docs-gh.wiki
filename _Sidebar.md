@@ -2,5 +2,5 @@
   - [JavaDoc](https://github.com/Materdelo/zse-docs-gh/wiki/JavaDoc)
   - [PyDoc](https://github.com/Materdelo/zse-docs-gh/wiki/PyDoc)
   - [Sphinx](https://github.com/Materdelo/zse-docs-gh/wiki/Sphinx)
-  - [PHPDocumentator](https://github.com/Materdelo/zse-docs-gh/wiki/phpDocumentator)
+  - [PHPDocumentator](https://github.com/Materdelo/zse-docs-gh/wiki/phpDocumentor)
   - [Autor](https://github.com/Materdelo/zse-docs-gh/wiki/Autor)
