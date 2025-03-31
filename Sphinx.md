@@ -10,4 +10,4 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 `sphinx-build -b [format] [sourcedir] [builddir]`<br><br>
 `sphinx-build -b html katalogKlas mojaDokumentacja`
 ### Wynik
-![Wynik JavaDoc](https://cdn.discordapp.com/attachments/1034029157065171026/1342940688983134268/image.png?ex=67bb767a&is=67ba24fa&hm=33d7d4762e866b15ed735e177fa14fb9e4573c9180ba289a86d19183afe8ed37&)
+![Wynik sphinx](https://github.com/user-attachments/assets/e0ec9a70-56f4-4894-a173-3a8223051e63)
