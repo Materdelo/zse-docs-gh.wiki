@@ -18,4 +18,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 `python3 -m pydoc -w MojModul/MojaKlasa`
 
 ### Wynik
-![Wynik PyDoc](https://cdn.discordapp.com/attachments/1034029157065171026/1342934039925100594/image.png?ex=67bb7049&is=67ba1ec9&hm=d34d2b503cd92743b8b5f87f29a14fb008e6b211f23e3ebc180dda2f84db4d64&)
+![Wynik pydoc](https://github.com/user-attachments/assets/72792a76-d989-4f69-9ff3-217fa157df1e)
