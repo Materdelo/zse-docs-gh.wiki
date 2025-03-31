@@ -8,4 +8,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez ?społeczn
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 
 ## Wynik
-![Wynik phpDocumentator](https://cdn.discordapp.com/attachments/1034029157065171026/1343480339078582303/image.png?ex=67bd6d11&is=67bc1b91&hm=b471e1233e77c67e1393fb104b8e8e10f8d1b51f10e50eaf400d23fc6b63982b&)
+![Wynik phpDocumentor](https://github.com/user-attachments/assets/ad79f8aa-9e6a-4e3c-9db4-e4b681130064)
